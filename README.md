@@ -84,7 +84,7 @@ model = alTogether * translate2 * scale * translate(-0.5, 0, -0.5);
 | **Door** | `9` | Rotates smoothly about its hinge edge between `0°` and `90°` at `90 °/s` |
 | **Rain** | `0` | 70 drops fall continuously outside the window using `fmod()` wrapping |
 
----
+--- 
 
 ## Controls
 
