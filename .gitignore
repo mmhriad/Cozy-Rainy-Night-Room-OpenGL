@@ -1,0 +1,22 @@
+# Visual Studio / Build artifacts
+.vs/
+x64/
+Debug/
+Release/
+build/
+Lighting/
+*.user
+*.ipch
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.log
+*.exe
+*.recipe
+
+# OS files
+.DS_Store
+desktop.ini
+._desktop.ini
+Thumbs.db
