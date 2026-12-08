@@ -6,16 +6,6 @@ Every object in the scene—furniture, architecture, exterior buildings, and fal
 
 ---
 
-## Output Screenshots
-
-> Place 2–3 screenshots in `screenshots/` (`output1.png`, `output2.png`, `output3.png`):
-
-| Wide Interior View | Cozy Lamp & Ceiling Spotlight | Rainy Night Window & Exterior |
-| :---: | :---: | :---: |
-| ![Wide Interior View](screenshots/output1.png) | ![Cozy Lamp & Ceiling Spotlight](screenshots/output2.png) | ![Rainy Night Window](screenshots/output3.png) |
-
----
-
 ## Key Highlights
 
 - **Single-Primitive Scene**: **439 cubes per frame** (**5,268 triangles**) rendered from one VAO across **20 named scene functions** sharing a single `drawCube` helper.
